@@ -1,0 +1,19 @@
+<html xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:p="http://primefaces.org/ui">
+<h:head>
+	<title>Carros Online</title>
+</h:head>
+<h:body>
+	<h:form id="menu">
+		<p:panel header="Carros Online">
+			<p:outputLabel value="Cadastro relacional de marcas, carros e acessorios." />
+			<p:separator />
+			<p:menubar>
+				<p:menuitem value="Dashboard" icon="pi pi-home" action="#{indexController.redirectHome()}" />
+				<p:menuitem value="Cadastro de carros" icon="pi pi-car" action="#{indexController.redirectCarro()}" />
+			</p:menubar>
+		</p:panel>
+	</h:form>
+</h:body>
+</html>

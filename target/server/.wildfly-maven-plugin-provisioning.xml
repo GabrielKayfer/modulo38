@@ -1,0 +1,7 @@
+<?xml version="1.0" ?>
+
+<installation xmlns="urn:jboss:galleon:provisioning:3.0">
+    <feature-pack location="org.wildfly:wildfly-galleon-pack:25.0.0.Final">
+        <default-configs inherit="true"/>
+    </feature-pack>
+</installation>

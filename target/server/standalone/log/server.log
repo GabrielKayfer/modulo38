@@ -1,0 +1,186 @@
+2026-03-28 12:20:09,119 INFO  [org.jboss.modules] (main) JBoss Modules version 1.12.0.Final
+2026-03-28 12:20:09,821 INFO  [org.jboss.msc] (main) JBoss MSC version 1.4.13.Final
+2026-03-28 12:20:09,833 INFO  [org.jboss.threads] (main) JBoss Threads version 2.4.0.Final
+2026-03-28 12:20:09,962 INFO  [org.jboss.as] (MSC service thread 1-2) WFLYSRV0049: WildFly Full 25.0.0.Final (WildFly Core 17.0.1.Final) starting
+2026-03-28 12:20:09,965 DEBUG [org.jboss.as.config] (MSC service thread 1-2) Configured system properties:
+	file.encoding = Cp1252
+	file.separator = \
+	java.awt.headless = true
+	java.class.path = C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\jboss-modules.jar
+	java.class.version = 61.0
+	java.home = C:\Program Files\Microsoft\jdk-17.0.18.8-hotspot
+	java.io.tmpdir = C:\Users\gabri\AppData\Local\Temp\
+	java.library.path = C:\Program Files\Microsoft\jdk-17.0.18.8-hotspot\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Microsoft\jdk-17.0.18.8-hotspot\bin;C:\Users\gabri\.codex\tmp\arg0\codex-arg03eG17x;C:\Program Files\Microsoft\jdk-17.0.18.8-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Microsoft\jdk-17.0.18.8-hotspot\bin;C:\Users\gabri\AppData\Local\Microsoft\WindowsApps;C:\Users\gabri\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\gabri\AppData\Roaming\npm;C:\Users\gabri\AppData\Local\OpenAI\Codex\bin;C:\Program Files\WindowsApps\OpenAI.Codex_26.325.2171.0_x64__2p2nqsd0c76g0\app\resources;.
+	java.net.preferIPv4Stack = true
+	java.runtime.name = OpenJDK Runtime Environment
+	java.runtime.version = 17.0.18+8-LTS
+	java.specification.maintenance.version = 1
+	java.specification.name = Java Platform API Specification
+	java.specification.vendor = Oracle Corporation
+	java.specification.version = 17
+	java.util.logging.manager = org.jboss.logmanager.LogManager
+	java.vendor = Microsoft
+	java.vendor.url = https://www.microsoft.com
+	java.vendor.url.bug = https://github.com/microsoft/openjdk/issues
+	java.vendor.version = Microsoft-13106358
+	java.version = 17.0.18
+	java.version.date = 2026-01-20
+	java.vm.compressedOopsMode = 32-bit
+	java.vm.info = mixed mode, sharing
+	java.vm.name = OpenJDK 64-Bit Server VM
+	java.vm.specification.name = Java Virtual Machine Specification
+	java.vm.specification.vendor = Oracle Corporation
+	java.vm.specification.version = 17
+	java.vm.vendor = Microsoft
+	java.vm.version = 17.0.18+8-LTS
+	javax.management.builder.initial = org.jboss.as.jmx.PluggableMBeanServerBuilder
+	jboss.home.dir = C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server
+	jboss.host.name = buble
+	jboss.modules.dir = C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\modules
+	jboss.modules.system.pkgs = org.jboss.byteman
+	jboss.node.name = buble
+	jboss.qualified.host.name = buble
+	jboss.server.base.dir = C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\standalone
+	jboss.server.config.dir = C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\standalone\configuration
+	jboss.server.data.dir = C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\standalone\data
+	jboss.server.deploy.dir = C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\standalone\data\content
+	jboss.server.log.dir = C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\standalone\log
+	jboss.server.name = buble
+	jboss.server.persist.config = true
+	jboss.server.temp.dir = C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\standalone\tmp
+	jdk.debug = release
+	line.separator = 
+
+	logging.configuration = file:C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\standalone\configuration/logging.properties
+	module.path = C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\modules
+	native.encoding = Cp1252
+	org.jboss.boot.log.file = C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\standalone\log\server.log
+	org.jboss.resolver.warning = true
+	os.arch = amd64
+	os.name = Windows 11
+	os.version = 10.0
+	path.separator = ;
+	program.name = standalone.bat
+	sun.arch.data.model = 64
+	sun.boot.library.path = C:\Program Files\Microsoft\jdk-17.0.18.8-hotspot\bin
+	sun.cpu.endian = little
+	sun.cpu.isalist = amd64
+	sun.io.unicode.encoding = UnicodeLittle
+	sun.java.command = C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\jboss-modules.jar -mp C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\modules org.jboss.as.standalone -Djboss.home.dir=C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server -c standalone.xml
+	sun.java.launcher = SUN_STANDARD
+	sun.jnu.encoding = Cp1252
+	sun.management.compiler = HotSpot 64-Bit Tiered Compilers
+	sun.os.patch.level = 
+	sun.stderr.encoding = cp850
+	sun.stdout.encoding = cp850
+	user.country = BR
+	user.country.format = US
+	user.dir = C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline
+	user.home = C:\Users\gabri
+	user.language = pt
+	user.language.format = en
+	user.name = gabri
+	user.script = 
+	user.timezone = America/Sao_Paulo
+	user.variant = 
+2026-03-28 12:20:09,967 DEBUG [org.jboss.as.config] (MSC service thread 1-2) VM Arguments: -Dprogram.name=standalone.bat -Xms64M -Xmx512M -XX:MetaspaceSize=96M -XX:MaxMetaspaceSize=256m -Djava.net.preferIPv4Stack=true -Djboss.modules.system.pkgs=org.jboss.byteman -Djava.awt.headless=true --add-exports=java.desktop/sun.awt=ALL-UNNAMED --add-exports=java.naming/com.sun.jndi.ldap=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.security=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.management/javax.management=ALL-UNNAMED --add-opens=java.naming/javax.naming=ALL-UNNAMED -Dorg.jboss.boot.log.file=C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\standalone\log\server.log -Dlogging.configuration=file:C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\standalone\configuration/logging.properties 
+2026-03-28 12:20:10,714 INFO  [org.wildfly.security] (ServerService Thread Pool -- 27) ELY00001: WildFly Elytron version 1.17.1.Final
+2026-03-28 12:20:11,731 INFO  [org.jboss.as.repository] (ServerService Thread Pool -- 5) WFLYDR0001: Content added at location C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\standalone\data\content\32\fabc1fa927cb4b30bc3f60e20fae702b8196ff\content
+2026-03-28 12:20:11,783 INFO  [org.jboss.as.server] (Controller Boot Thread) WFLYSRV0039: Creating http management service using socket-binding (management-http)
+2026-03-28 12:20:11,816 INFO  [org.xnio] (MSC service thread 1-1) XNIO version 3.8.4.Final
+2026-03-28 12:20:11,833 INFO  [org.xnio.nio] (MSC service thread 1-1) XNIO NIO Implementation Version 3.8.4.Final
+2026-03-28 12:20:11,886 INFO  [org.jboss.as.jaxrs] (ServerService Thread Pool -- 56) WFLYRS0016: RESTEasy version 4.7.2.Final
+2026-03-28 12:20:11,896 INFO  [org.wildfly.extension.elytron.oidc._private] (ServerService Thread Pool -- 52) WFLYOIDC0001: Activating WildFly Elytron OIDC Subsystem
+2026-03-28 12:20:11,923 INFO  [org.wildfly.extension.microprofile.config.smallrye] (ServerService Thread Pool -- 64) WFLYCONF0001: Activating MicroProfile Config Subsystem
+2026-03-28 12:20:11,924 INFO  [org.jboss.as.clustering.infinispan] (ServerService Thread Pool -- 54) WFLYCLINF0001: Activating Infinispan subsystem.
+2026-03-28 12:20:11,923 INFO  [org.wildfly.extension.health] (ServerService Thread Pool -- 53) WFLYHEALTH0001: Activating Base Health Subsystem
+2026-03-28 12:20:11,923 INFO  [org.wildfly.extension.microprofile.jwt.smallrye] (ServerService Thread Pool -- 65) WFLYJWT0001: Activating MicroProfile JWT Subsystem
+2026-03-28 12:20:11,931 WARN  [org.jboss.as.txn] (ServerService Thread Pool -- 74) WFLYTX0013: The node-identifier attribute on the /subsystem=transactions is set to the default value. This is a danger for environments running multiple servers. Please make sure the attribute value is unique.
+2026-03-28 12:20:11,952 INFO  [org.jboss.as.jsf] (ServerService Thread Pool -- 61) WFLYJSF0007: Activated the following Jakarta Server Faces Implementations: [main]
+2026-03-28 12:20:11,965 INFO  [org.wildfly.extension.microprofile.opentracing] (ServerService Thread Pool -- 66) WFLYTRACEXT0001: Activating MicroProfile OpenTracing Subsystem
+2026-03-28 12:20:11,976 INFO  [org.wildfly.extension.metrics] (ServerService Thread Pool -- 63) WFLYMETRICS0001: Activating Base Metrics Subsystem
+2026-03-28 12:20:11,981 INFO  [org.wildfly.extension.io] (ServerService Thread Pool -- 55) WFLYIO001: Worker 'default' has auto-configured to 28 IO threads with 224 max task threads based on your 14 available processors
+2026-03-28 12:20:12,018 INFO  [org.jboss.as.naming] (ServerService Thread Pool -- 67) WFLYNAM0001: Activating Naming Subsystem
+2026-03-28 12:20:12,021 INFO  [org.jboss.as.webservices] (ServerService Thread Pool -- 76) WFLYWS0002: Activating WebServices Extension
+2026-03-28 12:20:12,123 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-4) WFLYUT0003: Undertow 2.2.12.Final starting
+2026-03-28 12:20:12,174 INFO  [org.jboss.as.connector] (MSC service thread 1-4) WFLYJCA0009: Starting Jakarta Connectors Subsystem (WildFly/IronJacamar 1.5.2.Final)
+2026-03-28 12:20:12,206 INFO  [org.jboss.as.connector.subsystems.datasources] (ServerService Thread Pool -- 44) WFLYJCA0004: Deploying JDBC-compliant driver class org.h2.Driver (version 1.4)
+2026-03-28 12:20:12,257 INFO  [org.jboss.as.connector.subsystems.datasources] (ServerService Thread Pool -- 44) WFLYJCA0005: Deploying non-JDBC-compliant driver class org.postgresql.Driver (version 42.7)
+2026-03-28 12:20:12,289 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-1) WFLYJCA0018: Started Driver service with driver-name = h2
+2026-03-28 12:20:12,291 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-7) WFLYJCA0018: Started Driver service with driver-name = postgres
+2026-03-28 12:20:12,303 INFO  [org.jboss.as.naming] (MSC service thread 1-1) WFLYNAM0003: Starting Naming Service
+2026-03-28 12:20:12,323 INFO  [org.jboss.as.mail.extension] (MSC service thread 1-2) WFLYMAIL0001: Bound mail session [java:jboss/mail/Default]
+2026-03-28 12:20:12,362 INFO  [org.jboss.remoting] (MSC service thread 1-6) JBoss Remoting version 5.0.23.Final
+2026-03-28 12:20:12,381 WARN  [org.wildfly.extension.elytron] (MSC service thread 1-1) WFLYELY00023: KeyStore file 'C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\standalone\configuration\application.keystore' does not exist. Used blank.
+2026-03-28 12:20:12,382 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 75) WFLYUT0014: Creating file handler for path 'C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server/welcome-content' with options [directory-listing: 'false', follow-symlink: 'false', case-sensitive: 'true', safe-symlink-paths: '[]']
+2026-03-28 12:20:12,513 WARN  [org.wildfly.extension.elytron] (MSC service thread 1-1) WFLYELY01084: KeyStore C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\standalone\configuration\application.keystore not found, it will be auto generated on first use with a self-signed certificate for host localhost
+2026-03-28 12:20:12,567 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-8) WFLYUT0012: Started server default-server.
+2026-03-28 12:20:12,576 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-8) Queuing requests.
+2026-03-28 12:20:12,582 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-8) WFLYUT0018: Host default-host starting
+2026-03-28 12:20:12,728 INFO  [org.jboss.as.ejb3] (MSC service thread 1-2) WFLYEJB0481: Strict pool slsb-strict-max-pool is using a max instance size of 224 (per class), which is derived from thread worker pool sizing.
+2026-03-28 12:20:12,728 INFO  [org.jboss.as.ejb3] (MSC service thread 1-6) WFLYEJB0482: Strict pool mdb-strict-max-pool is using a max instance size of 56 (per class), which is derived from the number of CPUs on this host.
+2026-03-28 12:20:12,732 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-3) WFLYUT0006: Undertow HTTP listener default listening on 127.0.0.1:8081
+2026-03-28 12:20:12,928 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-2) WFLYUT0006: Undertow HTTPS listener https listening on 127.0.0.1:8444
+2026-03-28 12:20:13,018 INFO  [org.jboss.as.patching] (MSC service thread 1-1) WFLYPAT0050: WildFly Full cumulative patch ID is: base, one-off patches include: none
+2026-03-28 12:20:13,024 INFO  [org.jboss.as.server.deployment.scanner] (MSC service thread 1-4) WFLYDS0013: Started FileSystemDeploymentService for directory C:\Users\gabri\Desktop\EBAC_Beck_end\modulo38\CarrosOnline\target\server\standalone\deployments
+2026-03-28 12:20:13,040 INFO  [org.jboss.as.server.deployment] (MSC service thread 1-2) WFLYSRV0027: Starting deployment of "CarrosOnline-0.0.1-SNAPSHOT.war" (runtime-name: "CarrosOnline-0.0.1-SNAPSHOT.war")
+2026-03-28 12:20:13,103 INFO  [org.jboss.as.ejb3] (MSC service thread 1-5) WFLYEJB0493: Jakarta Enterprise Beans subsystem suspension complete
+2026-03-28 12:20:13,121 INFO  [org.jboss.ws.common.management] (MSC service thread 1-6) JBWS022052: Starting JBossWS 5.4.4.Final (Apache CXF 3.4.4) 
+2026-03-28 12:20:13,199 INFO  [org.jboss.as.connector.subsystems.datasources] (MSC service thread 1-5) WFLYJCA0001: Bound data source [java:/PostGreDS]
+2026-03-28 12:20:13,199 INFO  [org.jboss.as.connector.subsystems.datasources] (MSC service thread 1-6) WFLYJCA0001: Bound data source [java:jboss/datasources/ExampleDS]
+2026-03-28 12:20:14,285 INFO  [org.jboss.as.jpa] (MSC service thread 1-8) WFLYJPA0002: Read persistence.xml for prod
+2026-03-28 12:20:14,431 INFO  [org.jipijapa] (MSC service thread 1-6) JIPIORMV53020253: Second level cache enabled for CarrosOnline-0.0.1-SNAPSHOT.war#prod
+2026-03-28 12:20:14,992 INFO  [org.jboss.weld.deployer] (MSC service thread 1-5) WFLYWELD0003: Processing weld deployment CarrosOnline-0.0.1-SNAPSHOT.war
+2026-03-28 12:20:15,116 INFO  [org.hibernate.validator.internal.util.Version] (MSC service thread 1-5) HV000001: Hibernate Validator 6.0.22.Final
+2026-03-28 12:20:15,363 INFO  [org.jboss.as.ejb3.deployment] (MSC service thread 1-5) WFLYEJB0473: JNDI bindings for session bean named 'CarroDAO' in deployment unit 'deployment "CarrosOnline-0.0.1-SNAPSHOT.war"' are as follows:
+
+	java:global/CarrosOnline-0.0.1-SNAPSHOT/CarroDAO!br.com.rpires.dao.ICarroDAO
+	java:app/CarrosOnline-0.0.1-SNAPSHOT/CarroDAO!br.com.rpires.dao.ICarroDAO
+	java:module/CarroDAO!br.com.rpires.dao.ICarroDAO
+	java:global/CarrosOnline-0.0.1-SNAPSHOT/CarroDAO
+	java:app/CarrosOnline-0.0.1-SNAPSHOT/CarroDAO
+	java:module/CarroDAO
+
+2026-03-28 12:20:15,364 INFO  [org.jboss.as.ejb3.deployment] (MSC service thread 1-5) WFLYEJB0473: JNDI bindings for session bean named 'CarroService' in deployment unit 'deployment "CarrosOnline-0.0.1-SNAPSHOT.war"' are as follows:
+
+	java:global/CarrosOnline-0.0.1-SNAPSHOT/CarroService!br.com.rpires.service.ICarroService
+	java:app/CarrosOnline-0.0.1-SNAPSHOT/CarroService!br.com.rpires.service.ICarroService
+	java:module/CarroService!br.com.rpires.service.ICarroService
+	java:global/CarrosOnline-0.0.1-SNAPSHOT/CarroService
+	java:app/CarrosOnline-0.0.1-SNAPSHOT/CarroService
+	java:module/CarroService
+
+2026-03-28 12:20:15,421 INFO  [org.infinispan.CONTAINER] (ServerService Thread Pool -- 78) ISPN000128: Infinispan version: Infinispan 'Taedonggang' 12.1.7.Final
+2026-03-28 12:20:15,543 INFO  [org.jboss.as.jpa] (ServerService Thread Pool -- 78) WFLYJPA0010: Starting Persistence Unit (phase 1 of 2) Service 'CarrosOnline-0.0.1-SNAPSHOT.war#prod'
+2026-03-28 12:20:15,614 INFO  [org.hibernate.jpa.internal.util.LogHelper] (ServerService Thread Pool -- 78) HHH000204: Processing PersistenceUnitInfo [
+	name: prod
+	...]
+2026-03-28 12:20:15,877 INFO  [io.jaegertracing.internal.JaegerTracer] (MSC service thread 1-5) No shutdown hook registered: Please call close() manually on application shutdown.
+2026-03-28 12:20:15,879 INFO  [org.wildfly.microprofile.opentracing.smallrye] (MSC service thread 1-5) WFLYTRAC0001: Tracer initialized: JaegerTracer(version=Java-1.6.0, serviceName=CarrosOnline-0.0.1-SNAPSHOT.war, reporter=RemoteReporter(sender=org.wildfly.extension.microprofile.opentracing.spi.sender.WildFlySender@41c7ab80, closeEnqueueTimeout=1000), sampler=ConstSampler(decision=true, tags={sampler.type=const, sampler.param=true}), tags={hostname=buble, jaeger.version=Java-1.6.0, ip=192.168.15.3}, zipkinSharedRpcSpan=false, expandExceptionLogs=false, useTraceId128Bit=false)
+2026-03-28 12:20:15,907 INFO  [org.hibernate.Version] (ServerService Thread Pool -- 78) HHH000412: Hibernate Core {5.3.23.Final}
+2026-03-28 12:20:15,911 INFO  [org.hibernate.cfg.Environment] (ServerService Thread Pool -- 78) HHH000206: hibernate.properties not found
+2026-03-28 12:20:15,942 INFO  [org.infinispan.CONFIG] (MSC service thread 1-4) ISPN000152: Passivation configured without an eviction policy being selected. Only manually evicted entities will be passivated.
+2026-03-28 12:20:15,944 INFO  [org.infinispan.CONFIG] (MSC service thread 1-4) ISPN000152: Passivation configured without an eviction policy being selected. Only manually evicted entities will be passivated.
+2026-03-28 12:20:16,018 INFO  [org.infinispan.CONTAINER] (ServerService Thread Pool -- 79) ISPN000556: Starting user marshaller 'org.wildfly.clustering.infinispan.spi.marshalling.InfinispanProtoStreamMarshaller'
+2026-03-28 12:20:16,067 INFO  [org.jipijapa] (MSC service thread 1-6) JIPIORMV53020253: Second level cache enabled for CarrosOnline-0.0.1-SNAPSHOT.war#prod
+2026-03-28 12:20:16,259 INFO  [org.infinispan.CONTAINER] (ServerService Thread Pool -- 79) ISPN000025: wakeUpInterval is <= 0, not starting expired purge thread
+2026-03-28 12:20:16,304 INFO  [org.hibernate.annotations.common.Version] (ServerService Thread Pool -- 78) HCANN000001: Hibernate Commons Annotations {5.0.5.Final}
+2026-03-28 12:20:16,321 INFO  [org.jboss.as.clustering.infinispan] (ServerService Thread Pool -- 79) WFLYCLINF0002: Started http-remoting-connector cache from ejb container
+2026-03-28 12:20:16,583 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-6) WFLYJCA0005: Deploying non-JDBC-compliant driver class org.postgresql.Driver (version 42.7)
+2026-03-28 12:20:16,623 INFO  [org.jboss.weld.Version] (MSC service thread 1-6) WELD-000900: 3.1.8 (Final)
+2026-03-28 12:20:16,740 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-4) WFLYJCA0018: Started Driver service with driver-name = CarrosOnline-0.0.1-SNAPSHOT.war_org.postgresql.Driver_42_7
+2026-03-28 12:20:16,935 INFO  [org.jboss.as.jpa] (ServerService Thread Pool -- 78) WFLYJPA0010: Starting Persistence Unit (phase 2 of 2) Service 'CarrosOnline-0.0.1-SNAPSHOT.war#prod'
+2026-03-28 12:20:17,181 INFO  [org.hibernate.dialect.Dialect] (ServerService Thread Pool -- 78) HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2026-03-28 12:20:17,257 INFO  [org.hibernate.engine.jdbc.env.internal.LobCreatorBuilderImpl] (ServerService Thread Pool -- 78) HHH000424: Disabling contextual LOB creation as createClob() method threw error : java.lang.reflect.InvocationTargetException
+2026-03-28 12:20:17,267 INFO  [org.hibernate.type.BasicTypeRegistry] (ServerService Thread Pool -- 78) HHH000270: Type registration [java.util.UUID] overrides previous : org.hibernate.type.UUIDBinaryType@48fefcd
+2026-03-28 12:20:17,279 INFO  [org.hibernate.envers.boot.internal.EnversServiceImpl] (ServerService Thread Pool -- 78) Envers integration enabled? : true
+2026-03-28 12:20:18,160 INFO  [org.hibernate.hql.internal.QueryTranslatorFactoryInitiator] (ServerService Thread Pool -- 78) HHH000397: Using ASTQueryTranslatorFactory
+2026-03-28 12:20:18,387 WARN  [org.jboss.weld.Bootstrap] (MSC service thread 1-5) WELD-000146: BeforeBeanDiscovery.addAnnotatedType(AnnotatedType<?>) used for class com.sun.faces.flow.FlowDiscoveryCDIHelper is deprecated from CDI 1.1!
+2026-03-28 12:20:19,053 INFO  [javax.enterprise.resource.webcontainer.jsf.config] (ServerService Thread Pool -- 83) Inicializando Mojarra 2.3.14.SP04 para o contexto '/CarrosOnline'
+2026-03-28 12:20:20,790 INFO  [org.primefaces.webapp.PostConstructApplicationEventListener] (ServerService Thread Pool -- 83) Running on PrimeFaces 11.0.0
+2026-03-28 12:20:20,841 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 83) WFLYUT0021: Registered web context: '/CarrosOnline' for server 'default-server'
+2026-03-28 12:20:20,943 INFO  [org.jboss.as.server] (ServerService Thread Pool -- 45) WFLYSRV0010: Deployed "CarrosOnline-0.0.1-SNAPSHOT.war" (runtime-name : "CarrosOnline-0.0.1-SNAPSHOT.war")
+2026-03-28 12:20:21,000 INFO  [org.jboss.as.server] (Controller Boot Thread) WFLYSRV0212: Resuming server
+2026-03-28 12:20:21,003 INFO  [org.jboss.as] (Controller Boot Thread) WFLYSRV0025: WildFly Full 25.0.0.Final (WildFly Core 17.0.1.Final) started in 12234ms - Started 563 of 743 services (342 services are lazy, passive or on-demand)
+2026-03-28 12:20:21,007 INFO  [org.jboss.as] (Controller Boot Thread) WFLYSRV0060: Http management interface listening on http://127.0.0.1:9991/management
+2026-03-28 12:20:21,007 INFO  [org.jboss.as] (Controller Boot Thread) WFLYSRV0051: Admin console listening on http://127.0.0.1:9991

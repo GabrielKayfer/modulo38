@@ -1,0 +1,45 @@
+<html xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:p="http://primefaces.org/ui">
+<h:head>
+	<title>Cadastro de Carros</title>
+</h:head>
+<h:body>
+	<h:form id="carroForm">
+		<p:growl id="messages" showDetail="true" />
+		<p:panel header="Cadastro de carros">
+			<p:panelGrid columns="2" layout="grid">
+				<p:outputLabel for="modelo" value="Modelo" />
+				<p:inputText id="modelo" value="#{carroController.carro.modelo}" required="true" />
+				<p:outputLabel for="ano" value="Ano de fabricacao" />
+				<p:inputNumber id="ano" value="#{carroController.carro.anoFabricacao}" decimalPlaces="0" required="true" />
+				<p:outputLabel for="cor" value="Cor" />
+				<p:inputText id="cor" value="#{carroController.carro.cor}" required="true" />
+				<p:outputLabel for="preco" value="Preco" />
+				<p:inputNumber id="preco" value="#{carroController.carro.preco}" decimalPlaces="2" symbol="R$ " symbolPosition="p" required="true" />
+				<p:outputLabel for="marcaNome" value="Marca" />
+				<p:inputText id="marcaNome" value="#{carroController.carro.marca.nome}" required="true" />
+				<p:outputLabel for="paisOrigem" value="Pais de origem" />
+				<p:inputText id="paisOrigem" value="#{carroController.carro.marca.paisOrigem}" required="true" />
+				<p:outputLabel for="acessorios" value="Acessorios" />
+				<p:chips id="acessorios" value="#{carroController.acessorios}" addOnPaste="true" separator="," />
+			</p:panelGrid>
+			<p:separator />
+			<p:commandButton value="Salvar carro" icon="pi pi-save" action="#{carroController.salvar()}" update="@form tabelaCarros" />
+			<p:commandButton value="Novo" icon="pi pi-plus" action="#{carroController.novo()}" update="@form" process="@this" styleClass="ui-button-secondary" />
+		</p:panel>
+		<p:dataTable id="tabelaCarros" value="#{carroController.carros}" var="carro" paginator="true" rows="10" emptyMessage="Nenhum carro cadastrado.">
+			<p:column headerText="Modelo"><h:outputText value="#{carro.modelo}" /></p:column>
+			<p:column headerText="Marca"><h:outputText value="#{carro.marca.nome}" /></p:column>
+			<p:column headerText="Ano"><h:outputText value="#{carro.anoFabricacao}" /></p:column>
+			<p:column headerText="Preco">
+				<h:outputText value="#{carro.preco}">
+					<f:convertNumber type="currency" currencySymbol="R$ " locale="pt_BR" />
+				</h:outputText>
+			</p:column>
+			<p:column headerText="Acessorios"><h:outputText value="#{carroController.descreverAcessorios(carro)}" /></p:column>
+		</p:dataTable>
+	</h:form>
+</h:body>
+</html>
